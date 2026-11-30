@@ -209,7 +209,7 @@ def main() -> None:
             f"[CAAL_ID: {r[TITLE_FIELDS[2]]}]",
             # change "Copyright Holder Name" to "Owner" but
             # retain all other description field names
-            "description": f"{
+            "description": f"""{
                 ''.join(
                     [
                         f'<i>{d if d != DESCRIPTION_FIELDS[0] else OWNER_FIELD}</i>'
@@ -219,7 +219,7 @@ def main() -> None:
                         for d in DESCRIPTION_FIELDS
                     ]
                 )
-            }",
+            }""",
             "authors": [{"name": "CAAL UCL"}],
             # NOTE: if you are adding group and your account doesn't have access to
             # Institute of Archaeology (21660), you can try ARC RSDG (59983) instead
