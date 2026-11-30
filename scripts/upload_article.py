@@ -28,12 +28,14 @@ R drive.
 3. Paste your token into the .env file in the repository root (create it if
    it is missing; it is git-ignored, so it is never committed):
 
-       RDR_FIGSHARE_TOKEN=<your token>
+    RDR_FIGSHARE_TOKEN=<your token>
 
 4. Run the script:
 
-       python scripts/upload_article.py      # first article (index 0)
-       python scripts/upload_article.py 3    # fourth article (index 3)
+    # first article (index 0)
+    python scripts/upload_article.py
+    # fourth and fifth articles (index 3, batch of 2)
+    python scripts/upload_article.py -i 3 -b 2
 """
 
 import argparse
