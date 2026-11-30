@@ -212,12 +212,12 @@ def main() -> None:
             # change "Copyright Holder Name" to "Owner" but
             # retain all other description field names
             "description": f"""{
-                ''.join(
+                "".join(
                     [
-                        f'<i>{d if d != DESCRIPTION_FIELDS[0] else OWNER_FIELD}</i>'
-                        f'<br>{r[d].strip()}<br><br>'
+                        f"<i>{d if d != DESCRIPTION_FIELDS[0] else OWNER_FIELD}</i>"
+                        f"<br>{r[d].strip()}<br><br>"
                         if r[d]
-                        else ''
+                        else ""
                         for d in DESCRIPTION_FIELDS
                     ]
                 )
