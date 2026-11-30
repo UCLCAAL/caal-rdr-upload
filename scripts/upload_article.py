@@ -196,8 +196,8 @@ def main() -> None:
     print(f"Folders:  {[f.name for f in folder_paths]}")
     print(f"CAAL ids: {[row['Caal id'] for row in rows]}")
     print(
-        f"Files: {len(files)} in folder,",
-        f"uploading {len([f[:max_files] for f in files])}",
+        f"Files:    {sum(len(f) for f in files)} in folder,",
+        f"uploading {sum(len(f[:max_files]) for f in files)}",
     )
     files = [f[:max_files] for f in files]  # files[:None] keeps them all
 
