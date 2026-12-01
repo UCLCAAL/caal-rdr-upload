@@ -47,7 +47,6 @@ from pathlib import Path
 from typing import Any
 
 import requests
-
 from dotenv import load_dotenv
 
 load_dotenv()  # reads RDR_FIGSHARE_TOKEN from the .env file into the environment
@@ -133,7 +132,7 @@ def main() -> None:
         "--start_index",
         type=int,
         default=0,
-        help="index of first row to start with in archive csv (default = 0)",
+        help="index of first matching folder on RDSS, in name order (default = 0)",
     )
     parser.add_argument(
         "-b",
